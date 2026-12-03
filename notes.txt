@@ -1,0 +1,33 @@
+1. Create folder structure
+2. install all dipendencies = uv add playwright pandas openpyxl pydantic pydantic-settings, uv add --dev pytest ruff
+3. .env file 
+4. create setting.py (config)
+5. test config (uv run pytest tests/test_config.py -v)
+6. Centeralized logging (logger.py) utils
+7. Create a logging test (uv run pytest tests/test_logger.py -v)
+8. create Custom exception handling classes exceptions.py
+9. Create exception tests (uv run pytest tests/test_exceptions.py -v)
+10. create Application entry point and orchestrator - main.py	Starts the application, core/orchestrator.py	Controls the execution sequence
+11. Configure Python package execution , (uv run python -m rpa_challenge.main)
+12. Run your application ,(uv run python -m rpa_challenge.main), uv run python -m rpa_challenge.main, uv run pytest -v
+13. expected logs:
+-----------------------------------------------------------------------------------------------------------------
+ 2026-12-03 20:30:00 | INFO | rpa_challenge.main | Starting RPA Challenge application
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.core.orchestrator | Automation execution started
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.core.orchestrator | Application: RPA Challenge Automation
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.core.orchestrator | Environment: development
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.core.orchestrator | Browser: chromium
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.core.orchestrator | Application foundation initialized successfully
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.core.orchestrator | Automation execution finished
+
+2026-12-03 20:30:00 | INFO | rpa_challenge.main | Application completed successfully
+--------------------------------------------------------------------------------------------------------------------------
+
+
+
