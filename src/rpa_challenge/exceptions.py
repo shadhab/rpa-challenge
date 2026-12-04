@@ -41,3 +41,6 @@ class FormSubmissionError(SystemException):
 
 class ReportGenerationError(SystemException):
     """Raised when report generation fails."""
+
+class FileDownloadError(SystemException):
+    """Raised when a file download fails."""
